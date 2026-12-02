@@ -1,0 +1,19 @@
+{
+  "framework": "vite",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/api/inventory/present",
+      "destination": "https://aurelle-rfid-backend.onrender.com/api/inventory/present"
+    },
+    {
+      "source": "/api/events/latest",
+      "destination": "https://aurelle-rfid-backend.onrender.com/api/events/latest"
+    },
+    {
+      "source": "/tray/:path*",
+      "destination": "/index.html"
+    }
+  ]
+}
